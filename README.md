@@ -111,6 +111,24 @@
 
 ---
 
+---
+
+## 🏆 GitHub Achievements
+
+\<div align="center">
+
+\<a href="[https://github.com/Sayak-P](https://github.com/Sayak-P)"> \<img src="[https://img.shields.io/badge/GitHub-View%20My%20Achievements-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-View%20My%20Achievements-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Achievements"/> \</a>
+
+\<br/>\<br/>
+
+**Check out my GitHub profile for achievements and milestones!**
+
+\</div>
+
+---
+
+
+
 ## 🐍 Contribution Snake
 
 <div align="center">
